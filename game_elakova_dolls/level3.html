@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="styles/draw.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/game.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-stats">
+        <div class="stat-item">
+            <span class="stat-label">⏱️ Время:</span>
+            <span class="stat-value stat-timer">50</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">🎯 Очки:</span>
+            <span class="stat-value score">
+                <span class="score-main">0</span>
+                <span class="score-detail"></span>
+            </span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">📍 Задание:</span>
+            <span class="stat-value stat-currentLevel">1/3</span>
+        </div>
+        <a class="home-button" href="index.html">🏠 Меню</a>
+    </div>
+
+    <main class="main">
+        <div class="task container">
+            Оденьте куклу в синюю одежду
+        </div>
+        <div class="container">
+            <section class="content">
+                <div class="doll-container">
+                    <div class="doll-overflow">
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="0"> </canvas>
+                        </div>
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="1"> </canvas>
+                        </div>
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="2"> </canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="dress-container">
+                    <div class="color-selector">
+                        <button class="color-circle" style="--color:#fff;" data-color="бел"></button>
+                        <button class="color-circle" style="--color:#fbf;" data-color="сиренев"></button>
+                        <button class="color-circle" style="--color:#bff;" data-color="голуб"></button>
+                        <button class="color-circle" style="--color:#ffb;" data-color="жёлт"></button>
+                        <button class="color-circle" style="--color:#bbf;" data-color="пурпурн"></button>
+                        <button class="color-circle" style="--color:#bfb;" data-color="зелён"></button>
+                        <button class="color-circle" style="--color:#fbb;" data-color="розов"></button>
+                        <button class="color-circle selected" style="--color:#555;" data-color="чёрн"></button>
+                    </div>
+                    <div class="dress-wrapper">
+
+                    </div>
+                    <div class="dress-drawer">
+                        <div class="draw-tool">
+                            <div class="draw-stroke">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M167-120q-21 5-36.5-10.5T120-167l40-191 198 198-191 40Zm191-40L160-358l458-458q23-23 57-23t57 23l84 84q23 23 23 57t-23 57L358-160Zm317-600L261-346l85 85 414-414-85-85Z" />
+                                </svg>
+                            </div>
+                            <div class="draw-erase">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M690-240h190v80H610l80-80Zm-500 80-85-85q-23-23-23.5-57t22.5-58l440-456q23-24 56.5-24t56.5 23l199 199q23 23 23 57t-23 57L520-160H190Zm296-80 314-322-198-198-442 456 64 64h262Zm-6-240Z" />
+                                </svg>
+                            </div>
+                            <div class="draw-slider">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M480-120 320-280l56-56 64 63v-414l-64 63-56-56 160-160 160 160-56 57-64-64v414l64-63 56 56-160 160Z" />
+                                </svg>
+                                <div class="draw-slider-popup">
+                                    <input type="range" id="size-picker" min="4" max="160" value="80">
+                                </div>
+                            </div>
+                            <div class="draw-clear">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M280-120q-33 0-56.5-23.5T200-200v-520h-40v-80h200v-40h240v40h200v80h-40v520q0 33-23.5 56.5T680-120H280Zm400-600H280v520h400v-520ZM360-280h80v-360h-80v360Zm160 0h80v-360h-80v360ZM280-720v520-520Z" />
+                                </svg>
+                            </div>
+                            <div class="draw-save">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M840-680v480q0 33-23.5 56.5T760-120H200q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h480l160 160Zm-80 34L646-760H200v560h560v-446ZM480-240q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35ZM240-560h360v-160H240v160Zm-40-86v446-560 114Z" />
+                                </svg>
+                            </div>
+                            <div class="draw-return">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path
+                                        d="M280-200v-80h284q63 0 109.5-40T720-420q0-60-46.5-100T564-560H312l104 104-56 56-200-200 200-200 56 56-104 104h252q97 0 166.5 63T800-420q0 94-69.5 157T564-200H280Z" />
+                                </svg>
+                            </div>
+                            <div class="draw-confirm">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#000">
+                                    <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="draw-area-wrapper">
+                            <canvas class="draw-area" width="683px" height="2591px"> </canvas>
+                            <canvas class="draw-area-back" width="683px" height="2591px"> </canvas>
+                        </div>
+                        <div class="spacer">
+                            <div class="draw-result">100%</div>
+                        </div>
+                    </div>
+                    <div class="dress-buttons-wrapper">
+                        <button class="confirm-button">Проверить</button>
+                        <div class="dress-buttons">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </section>
+        </div>
+    </main>
+    <div class="popup-wrapper popup-finish">
+        <div class="popup">
+
+            <div class="popup-message"></div>
+            <div class="popup-control">
+                <a href="level3.html"><button class="popup-retry">Снова?</button></a>
+                <a href="index.html"><button class="popup-main">Главное меню</button></a>
+                <a href="records.html"><button class="popup-records">Результаты</button></a>
+            </div>
+        </div>
+    </div>
+    <script src="js/save.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/dress.js"></script>
+    <script src="js/dress-draw.js"></script>
+    <script src="js/level3.js"></script>
+    <script src="js/game.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Результаты игр</title>
+    <link rel="stylesheet" href="styles/records.css">
+</head>
+
+<body>
+    <div class="page">
+        <a href="index.html" class="home-link">← На главную</a>
+
+        <h1>Результаты игр</h1>
+
+        <!-- Фильтры -->
+        <div class="panel">
+            <div class="filters">
+                <div>
+                    <label for="filter-username">Пользователь</label>
+                    <input id="filter-username" type="text" placeholder="Фильтр по пользователю">
+                </div>
+
+                <div>
+                    <label for="filter-difficulty">Сложность</label>
+                    <select id="filter-difficulty">
+                        <option value="">Все сложности</option>
+                        <option value="Лёгкая">Лёгкий</option>
+                        <option value="Средняя">Средний</option>
+                        <option value="Тяжёлая">Тяжёлый</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="filter-min-result">Минимальный счёт</label>
+                    <input id="filter-min-result" type="number" step="any" placeholder="10">
+                </div>
+
+                <div>
+                    <label for="filter-max-result">Максимальный счёт</label>
+                    <input id="filter-max-result" type="number" step="any" placeholder="100">
+                </div>
+
+                <div class="filters-actions">
+                    <button id="reset-filters-btn">Сбросить фильтры</button>
+                    <button id="clear-results-btn" class="danger">Удалить все результаты</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="panel">
+            <div class="stats" id="stats-container">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="panel">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Пользователь</th>
+                        <th>Счёт</th>
+                        <th>Сложность</th>
+                    </tr>
+                </thead>
+                <tbody id="results-body">
+                    <!-- Filled by JS -->
+                </tbody>
+            </table>
+            <div id="empty-state" class="empty-state" style="display:none;">
+                Ещё нет результатов. Вы можете стать первым!
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/save.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/record.js"></script>
+</body>
+
+</html>

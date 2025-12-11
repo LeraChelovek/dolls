@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/game.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-stats">
+        <div class="stat-item">
+            <span class="stat-label">⏱️ Время:</span>
+            <span class="stat-value stat-timer">50</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">🎯 Очки:</span>
+            <span class="stat-value score">
+                <span class="score-main">0</span>
+                <span class="score-detail"></span>
+            </span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">📍 Задание:</span>
+            <span class="stat-value stat-currentLevel">1/3</span>
+        </div>
+        <a class="home-button" href="index.html">🏠 Меню</a>
+    </div>
+
+    <main class="main">
+
+        <div class="task container">
+            Оденьте куклу в синюю одежду
+        </div>
+        <div class="container">
+            <section class="content">
+                <div class="doll-container">
+                    <div class="doll-overflow">
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="0"> </canvas>
+                        </div>
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="1"> </canvas>
+                        </div>
+                        <div class="doll">
+                            <canvas width="683px" height="2591px" data-id="2"> </canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="dress-container">
+                    <div class="color-selector">
+                        <button class="color-circle" style="--color:#fff;" data-color="бел"></button>
+                        <button class="color-circle" style="--color:#fbf;" data-color="сиренев"></button>
+                        <button class="color-circle" style="--color:#bff;" data-color="голуб"></button>
+                        <button class="color-circle" style="--color:#ffb;" data-color="жёлт"></button>
+                        <button class="color-circle" style="--color:#bbf;" data-color="пурпурн"></button>
+                        <button class="color-circle" style="--color:#bfb;" data-color="зелён"></button>
+                        <button class="color-circle" style="--color:#fbb;" data-color="розов"></button>
+                        <button class="color-circle selected" style="--color:#555;" data-color="чёрн"></button>
+                    </div>
+                    <div class="dress-wrapper">
+
+                    </div>
+                    <div class="dress-buttons">
+                        <button class="confirm-button">Проверить</button>
+                    </div>
+                </div>
+            </section>
+            </section>
+        </div>
+    </main>
+    <div class="popup-wrapper popup-finish">
+        <div class="popup">
+
+            <div class="popup-message"></div>
+            <div class="popup-control">
+                <a href="level1.html"><button class="popup-retry">Снова?</button></a>
+                <a href="level2.html"><button class="popup-next">Следующий уровень</button></a>
+                <a href="index.html"><button class="popup-main">Главное меню</button></a>
+                <a href="records.html"><button class="popup-records">Результаты</button></a>
+            </div>
+        </div>
+    </div>
+    <script src="js/save.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/dress.js"></script>
+    <script src="js/dress-drop.js"></script>
+    <script src="js/level1.js"></script>
+    <script src="js/game.js"></script>
+</body>
+
+</html>

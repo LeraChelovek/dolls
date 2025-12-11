@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="main">
+        <div class="index-container">
+            <section class="login-page">
+                <h2>Введите ваше имя</h2>
+                <input type="text" class="nameInput" id="playerName" placeholder="Ваше имя" maxlength="20"
+                    autocomplete="off">
+                <div class="error-message" id="nameError"></div>
+
+                <div class="level-selection">
+                    <h3>Выберите уровень сложности:</h3>
+                    <div class="level-buttons">
+                        <button class="level-button" data-level="1" id="level-button-1">Лёгкий
+                        </button>
+                        <button class="level-button" data-level="2" id="level-button-2" disabled=true>Нормальный
+                        </button>
+                        <button class="level-button" data-level="3" id="level-button-3" disabled=true>Сложный
+                        </button>
+                    </div>
+                </div>
+
+                <button id="startGame" class="button-primary" disabled>Начать игру</button>
+                <a href="free.html"><button id="viewRating" class="button-secondary">Свободный режим</button></a>
+                <a href="records.html"><button id="viewRating" class="button-secondary">Таблица рекордов</button></a>
+                <h3>Инструкция:</h3>
+                <div class="level-instruction">
+                    <ul>
+                        <li>Играйте и наслаждайтесь</li>
+                        <li>В этой игре вам предосталены 3 уровня, в каждом из которых есть несколько заданий. 
+                            Выполняйте правила и получайте очки! Станьте первым в рейтинге!
+                            Вы сможете наряжать разных кукол в разнообразную одежду! И даже рисовать свою и сохранить себе в галерею!
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <canvas id="flowerCanvas" width="1920px" height="1080px"></canvas>
+        </div>
+    </main>
+    <script src="js/save.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>
