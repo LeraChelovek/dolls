@@ -245,6 +245,7 @@ function initSizePicker() {
             left: 50%;
             transform: translateX(-50%);
             background: white;
+            margin-left: 150px;
             padding: 15px;
             border-radius: 8px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.15);
